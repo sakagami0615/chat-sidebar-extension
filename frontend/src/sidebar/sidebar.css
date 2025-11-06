@@ -1,0 +1,11 @@
+:root { color-scheme: light dark; }
+html, body { height: 100%; margin: 0; }
+body { font-family: ui-sans-serif, system-ui, Segoe UI, Roboto, sans-serif; display: grid; grid-template-rows: auto 1fr auto; }
+header { padding: 8px 12px; border-bottom: 1px solid #ddd; }
+main { padding: 8px; overflow: auto; display: flex; flex-direction: column; gap: 6px; }
+footer { display: flex; gap: 6px; padding: 8px; border-top: 1px solid #ddd; }
+input { flex: 1; padding: 6px 8px; }
+button { padding: 6px 10px; }
+.msg { max-width: 100%; padding: 6px 8px; border-radius: 8px; }
+.me { align-self: flex-end; background: #e6f2ff; }
+.bot { align-self: flex-start; background: #f5f5f5; }

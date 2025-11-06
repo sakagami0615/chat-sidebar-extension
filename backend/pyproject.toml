@@ -1,0 +1,24 @@
+[project]
+name = "chat-sidebar-extension-backend"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "sakagami0615",email = "sakagami0615@gmail.com"}
+]
+readme = "../README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi (>=0.121.0,<0.122.0)",
+    "uvicorn (>=0.38.0,<0.39.0)",
+    "openai (>=2.7.1,<3.0.0)",
+    "python-dotenv (>=1.2.1,<2.0.0)"
+]
+
+[tool.poetry]
+package-mode = false
+
+[tool.poetry.group.dev.dependencies]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

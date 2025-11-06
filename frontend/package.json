@@ -1,0 +1,9 @@
+{
+  "name": "chat-sidebar-extension",
+  "version": "0.1.0",
+  "private": true,
+  "description": "",
+  "scripts": {
+    "package": "powershell -NoProfile -Command \"New-Item -ItemType Directory -Force -Path dist | Out-Null; Compress-Archive -Path * -DestinationPath dist/extension.zip -Force\""
+  }
+}
